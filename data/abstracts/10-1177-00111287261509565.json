@@ -1,0 +1,22 @@
+{
+ "doi": "10.1177/00111287261509565",
+ "url": "https://doi.org/10.1177/00111287261509565",
+ "title": "Does Disciplinary Segregation Reduce Misconduct? Evidence From Minnesota Prisons",
+ "journal": "Crime & Delinquency",
+ "issn": "0011-1287",
+ "authors": [
+  "McNeeley",
+  "Palmieri"
+ ],
+ "author_label": "McNeeley and Palmieri",
+ "published": "2026-11-25",
+ "created": "2026-11-25",
+ "online_date": "2026-11-25",
+ "date_label": "25 Nov 2026",
+ "meta_date": "25 November 2026",
+ "open_access": false,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261509565.json",
+ "abstract": "Prior research offers mixed evidence on whether disciplinary segregation deters or exacerbates prison misconduct. The study used administrative data from Minnesota state prisons to examine post-sanction misconduct after an individual’s first formal discipline case. After applying propensity score matching to balance cases that did and did not receive segregation, we estimated both time to new misconduct and the frequency of new incidents. Those who received disciplinary segregation had higher hazard of misconduct and accumulated more infractions. However, the length of segregation penalties was not associated with hazard or frequency of misconduct. These findings suggest segregation may not be effective as a behavior-management strategy and suggest that correctional systems should consider reducing the use and duration of segregation in favor of alternative, less harmful sanctions.",
+ "publisher_url": "https://doi.org/10.1177/00111287261509565"
+}

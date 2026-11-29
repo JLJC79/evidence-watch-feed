@@ -1,0 +1,21 @@
+{
+ "doi": "10.1007/s10940-026-09697-z",
+ "url": "https://doi.org/10.1007/s10940-026-09697-z",
+ "title": "Retransformation and Distributional Choice in the Estimation of Federal Sentencing Disparities",
+ "journal": "Journal of Quantitative Criminology",
+ "issn": "0748-4518",
+ "authors": [
+  "Doshi"
+ ],
+ "author_label": "Doshi",
+ "published": "2026-11-26",
+ "created": "2026-11-26",
+ "online_date": "2026-11-26",
+ "date_label": "26 Nov 2026",
+ "meta_date": "26 November 2026",
+ "open_access": true,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s10940-026-09697-z.json",
+ "abstract": "This study compares the conventional two-stage approach to estimating racial disparities in federal sentencing, which combines logit and log-OLS, with alternative hurdle models. It asks how much of the disagreement reflects the lognormal retransformation, and under what conditions. Using Doerner and Demuth’s (2010) 2001 analysis as a benchmark, I compare the two-stage lognormal approach with negative binomial and gamma hurdles that share its extensive margin logit, with district-cluster bootstrap inference on disparities in months. A lognormal hurdle, identical to the two-stage estimator, isolates distributional choice from how the margins are fit. The comparison extends to nine simulation scenarios and the 2001–2021 series. Substantive disparity patterns replicate across specifications and years. In 2001, two-stage disparities exceed hurdle disparities by 6 to 45 percent, depending on profile and contrast. With a common one-month minimum, two-stage standard errors for months-scale disparities are 1.2 to 2.0 times the hurdle values in every year and contrast, but t -statistics are similar because retransformation scales estimates and standard errors alike. Larger ratios in the recorded later data reflect sentences shorter than one month, not growing heterogeneity. Simulations show two-stage overstating disparities when sentences are capped or include very short terms and understating them under an uncapped heavy tail. No estimator reaches nominal coverage. Retransformation sets the scale of the estimate and its uncertainty and makes both sensitive to the cap and the coding of the shortest sentences. Reporting a direct conditional-mean hurdle model alongside the canonical specification shows how much a disparity depends on that assumption.",
+ "publisher_url": "https://doi.org/10.1007/s10940-026-09697-z"
+}
