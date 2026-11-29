@@ -1,4 +1,4 @@
-# Crossref pull — generated 2026-11-29 23:09 AEST (Brisbane)
+# Crossref pull — generated 2026-11-30 03:23 AEST (Brisbane)
 
 Window: articles dated on or after 2026-10-25 (35 days). Items in the issue's 21-day window are a subset; apply the window at build time using `online_date`. The 21-day subset is also published as window.md and window.json.
 
@@ -12,8 +12,8 @@ Window: articles dated on or after 2026-10-25 (35 days). Items in the issue's 21
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772
 - Racial and ethnic inequality in U.S. prison admissions: how admission route and geography change the comparison, 1991–2021 — Cho and Rhee · 18 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102786
-- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787
 - Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785
+- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787
 - Within-neighborhood permeability and crime: The role of accessibility and barriers — Cho et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102788
 - Exploring the relationships between the general theory of crime and social learning in computer hacking — Holt et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102769
 - When judgment outcomes change: Exploring miscarriages of justice in South Korea — Park et al. · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102771

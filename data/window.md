@@ -1,4 +1,4 @@
-# Issue window — generated 2026-11-29 23:09 AEST (Brisbane)
+# Issue window — generated 2026-11-30 03:23 AEST (Brisbane)
 
 Items dated on or after 2026-11-08 (21 days). 68 article(s) across 14 journals; 2 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
@@ -12,8 +12,8 @@ Items dated on or after 2026-11-08 (21 days). 68 article(s) across 14 journals; 
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784 · abstracts/10-1016-j-jcrimjus-2026-102784.json
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772 · abstracts/10-1016-j-jcrimjus-2026-102772.json
 - Racial and ethnic inequality in U.S. prison admissions: how admission route and geography change the comparison, 1991–2021 — Cho and Rhee · 18 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102786 · abstracts/10-1016-j-jcrimjus-2026-102786.json
-- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787 · abstracts/10-1016-j-jcrimjus-2026-102787.json
 - Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785 · abstracts/10-1016-j-jcrimjus-2026-102785.json
+- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787 · abstracts/10-1016-j-jcrimjus-2026-102787.json
 - Within-neighborhood permeability and crime: The role of accessibility and barriers — Cho et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102788 · abstracts/10-1016-j-jcrimjus-2026-102788.json
 - Exploring the relationships between the general theory of crime and social learning in computer hacking — Holt et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102769 · abstracts/10-1016-j-jcrimjus-2026-102769.json
 - When judgment outcomes change: Exploring miscarriages of justice in South Korea — Park et al. · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102771 · abstracts/10-1016-j-jcrimjus-2026-102771.json
