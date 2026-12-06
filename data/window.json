@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-11-29T17:23:56Z",
- "generated_at_brisbane": "2026-11-30 03:23 AEST",
- "window_from": "2026-11-08",
+ "generated_at_utc": "2026-12-06T05:58:07Z",
+ "generated_at_brisbane": "2026-12-06 15:58 AEST",
+ "window_from": "2026-11-15",
  "window_days": 21,
  "journal_count": 14,
  "article_count": 68,
- "report_count": 2,
+ "report_count": 1,
  "notes": [
-  "Subset of index.json: items whose online_date is on or after 2026-11-08 (21 days before the pull).",
+  "Subset of index.json: items whose online_date is on or after 2026-11-15 (21 days before the pull).",
   "Order of 'journals' is the fixed order the issue must use; a journal with no items in the window still appears.",
   "abstract_file is the path under data/ of the item's abstract file (abstract_url is the same file as a full URL).",
   "Items dropped as corrections, editorials, protocols or out-of-scope Campbell reviews are not listed here; see index.md."
@@ -36,6 +36,67 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102790",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102790",
+     "title": "The age-graded association between incarceration rates and homicide victimization, 1946–2024",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Tuttle"
+     ],
+     "author_label": "Tuttle",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102790.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102790.json"
+    },
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102791",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
+     "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Welner",
+      "DeLisi"
+     ],
+     "author_label": "Welner and DeLisi",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102791.json"
+    },
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102789",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
+     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Simpson"
+     ],
+     "author_label": "Simpson",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102789.json"
+    },
     {
      "doi": "10.1016/j.jcrimjus.2026.102784",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102784",
@@ -105,50 +166,6 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102786.json"
     },
     {
-     "doi": "10.1016/j.jcrimjus.2026.102785",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102785",
-     "title": "Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Alward",
-      "van Hall",
-      "Caudy",
-      "Baker"
-     ],
-     "author_label": "Alward et al.",
-     "published": "2027-01",
-     "created": "2026-11-17",
-     "online_date": "2026-11-17",
-     "date_label": "17 Nov 2026 (in press)",
-     "meta_date": "17 November 2026",
-     "open_access": true,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102785.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102787",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
-     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Smith",
-      "Warner"
-     ],
-     "author_label": "Smith and Warner",
-     "published": "2027-01",
-     "created": "2026-11-17",
-     "online_date": "2026-11-17",
-     "date_label": "17 Nov 2026 (in press)",
-     "meta_date": "17 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102787.json"
-    },
-    {
      "doi": "10.1016/j.jcrimjus.2026.102788",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102788",
      "title": "Within-neighborhood permeability and crime: The role of accessibility and barriers",
@@ -194,6 +211,50 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102769.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102785",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102785",
+     "title": "Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Alward",
+      "van Hall",
+      "Caudy",
+      "Baker"
+     ],
+     "author_label": "Alward et al.",
+     "published": "2027-01",
+     "created": "2026-11-17",
+     "online_date": "2026-11-17",
+     "date_label": "17 Nov 2026 (in press)",
+     "meta_date": "17 November 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102785.json"
+    },
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102787",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
+     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Smith",
+      "Warner"
+     ],
+     "author_label": "Smith and Warner",
+     "published": "2027-01",
+     "created": "2026-11-17",
+     "online_date": "2026-11-17",
+     "date_label": "17 Nov 2026 (in press)",
+     "meta_date": "17 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102787.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102771",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102771",
      "title": "When judgment outcomes change: Exploring miscarriages of justice in South Korea",
@@ -236,50 +297,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102783.json",
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102783.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102782",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102782",
-     "title": "Assessing how redeemability perceptions among law enforcement partners impact program implementation",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Davidson",
-      "Noorman",
-      "Donnelly",
-      "Nelson"
-     ],
-     "author_label": "Davidson et al.",
-     "published": "2027-01",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026 (in press)",
-     "meta_date": "11 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102782.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102782.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102770",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102770",
-     "title": "“I need to pay for school. Gotta do what you Gotta do:” financial hardship, compensated dating, and constrained decision-making among college students",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Bilali",
-      "Santos"
-     ],
-     "author_label": "Bilali and Santos",
-     "published": "2027-01",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026 (in press)",
-     "meta_date": "11 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102770.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102770.json"
     }
    ]
   },
@@ -290,6 +307,76 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1007/s11292-026-09773-1",
+     "url": "https://doi.org/10.1007/s11292-026-09773-1",
+     "title": "Misjudging the burglar: householders’ perceptions of burglary risk and prevention in two virtual reality experiments",
+     "journal": "Journal of Experimental Criminology",
+     "issn": "1573-3750",
+     "authors": [
+      "Talbot",
+      "Nee",
+      "van Gelder",
+      "Vernham",
+      "Otte"
+     ],
+     "author_label": "Talbot et al.",
+     "published": "2026-12-03",
+     "created": "2026-12-03",
+     "online_date": "2026-12-03",
+     "date_label": "3 Dec 2026",
+     "meta_date": "3 December 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09773-1.json",
+     "abstract_file": "abstracts/10-1007-s11292-026-09773-1.json"
+    },
+    {
+     "doi": "10.1007/s11292-026-09803-y",
+     "url": "https://doi.org/10.1007/s11292-026-09803-y",
+     "title": "Feasibility of mobile point-to-point speed enforcement: real-world evidence from urban and rural Queensland",
+     "journal": "Journal of Experimental Criminology",
+     "issn": "1573-3750",
+     "authors": [
+      "Anderson",
+      "Love",
+      "Truelove",
+      "Flanders",
+      "Larue"
+     ],
+     "author_label": "Anderson et al.",
+     "published": "2026-12-03",
+     "created": "2026-12-03",
+     "online_date": "2026-12-03",
+     "date_label": "3 Dec 2026",
+     "meta_date": "3 December 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09803-y.json",
+     "abstract_file": "abstracts/10-1007-s11292-026-09803-y.json"
+    },
+    {
+     "doi": "10.1007/s11292-026-09801-0",
+     "url": "https://doi.org/10.1007/s11292-026-09801-0",
+     "title": "An interactive simulation paradigm for studying suspect decision-making during police custody",
+     "journal": "Journal of Experimental Criminology",
+     "issn": "1573-3750",
+     "authors": [
+      "Spyropoulos",
+      "Asam",
+      "Manika"
+     ],
+     "author_label": "Spyropoulos et al.",
+     "published": "2026-12-01",
+     "created": "2026-12-01",
+     "online_date": "2026-12-01",
+     "date_label": "1 Dec 2026",
+     "meta_date": "1 December 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09801-0.json",
+     "abstract_file": "abstracts/10-1007-s11292-026-09801-0.json"
+    },
     {
      "doi": "10.1007/s11292-026-09800-1",
      "url": "https://doi.org/10.1007/s11292-026-09800-1",
@@ -380,30 +467,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09797-7.json",
      "abstract_file": "abstracts/10-1007-s11292-026-09797-7.json"
-    },
-    {
-     "doi": "10.1007/s11292-026-09799-5",
-     "url": "https://doi.org/10.1007/s11292-026-09799-5",
-     "title": "Does specialised treatment for sexually abusive behaviour in adolescence reduce reoffending into adulthood? A quasi-experimental follow-up to age 25",
-     "journal": "Journal of Experimental Criminology",
-     "issn": "1573-3750",
-     "authors": [
-      "Cale",
-      "Whitten",
-      "Perales",
-      "Rynne",
-      "Leclerc"
-     ],
-     "author_label": "Cale et al.",
-     "published": "2026-11-11",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026",
-     "meta_date": "11 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09799-5.json",
-     "abstract_file": "abstracts/10-1007-s11292-026-09799-5.json"
     }
    ]
   },
@@ -483,29 +546,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s40865-026-00330-y.json",
      "abstract_file": "abstracts/10-1007-s40865-026-00330-y.json"
-    },
-    {
-     "doi": "10.1007/s40865-026-00327-7",
-     "url": "https://doi.org/10.1007/s40865-026-00327-7",
-     "title": "From Hardship to Harm: Childhood Socioeconomic Disadvantage and Adolescent Antisocial Outcomes in Three UK Cohorts",
-     "journal": "Journal of Developmental and Life-Course Criminology",
-     "issn": "2199-4641",
-     "authors": [
-      "Rawers",
-      "McBride",
-      "Murphy",
-      "McElroy"
-     ],
-     "author_label": "Rawers et al.",
-     "published": "2026-11-12",
-     "created": "2026-11-12",
-     "online_date": "2026-11-12",
-     "date_label": "12 Nov 2026",
-     "meta_date": "12 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s40865-026-00327-7.json",
-     "abstract_file": "abstracts/10-1007-s40865-026-00327-7.json"
     }
    ]
   },
@@ -559,73 +599,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-07418825-2026-2757499.json",
      "abstract_file": "abstracts/10-1080-07418825-2026-2757499.json"
-    },
-    {
-     "doi": "10.1080/07418825.2026.2760715",
-     "url": "https://doi.org/10.1080/07418825.2026.2760715",
-     "title": "Can a Twitter-Based Measure of Racial Heterogeneity Explain Neighborhood Crime Differences? Proposing an Ambient Population Measure of Social Disorganization",
-     "journal": "Justice Quarterly",
-     "issn": "0741-8825",
-     "authors": [
-      "Tucker",
-      "O’Brien",
-      "Hangen"
-     ],
-     "author_label": "Tucker et al.",
-     "published": "2026-11-12",
-     "created": "2026-11-13",
-     "online_date": "2026-11-12",
-     "date_label": "12 Nov 2026",
-     "meta_date": "12 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-07418825-2026-2760715.json",
-     "abstract_file": "abstracts/10-1080-07418825-2026-2760715.json"
-    },
-    {
-     "doi": "10.1080/07418825.2026.2757498",
-     "url": "https://doi.org/10.1080/07418825.2026.2757498",
-     "title": "Closing the Gun Show Loophole? Evidence on Federal Firearms Licensing and Background Checks",
-     "journal": "Justice Quarterly",
-     "issn": "0741-8825",
-     "authors": [
-      "Kirk",
-      "Lanfear",
-      "Humphreys"
-     ],
-     "author_label": "Kirk et al.",
-     "published": "2026-11-12",
-     "created": "2026-11-12",
-     "online_date": "2026-11-12",
-     "date_label": "12 Nov 2026",
-     "meta_date": "12 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-07418825-2026-2757498.json",
-     "abstract_file": "abstracts/10-1080-07418825-2026-2757498.json"
-    },
-    {
-     "doi": "10.1080/07418825.2026.2747582",
-     "url": "https://doi.org/10.1080/07418825.2026.2747582",
-     "title": "Ambient Population and Crime: The Fragility of Causal Links in Urban Environments",
-     "journal": "Justice Quarterly",
-     "issn": "0741-8825",
-     "authors": [
-      "Albors Zumel",
-      "Tizzoni",
-      "Hernández",
-      "Campedelli"
-     ],
-     "author_label": "Albors Zumel et al.",
-     "published": "2026-11-10",
-     "created": "2026-11-10",
-     "online_date": "2026-11-10",
-     "date_label": "10 Nov 2026",
-     "meta_date": "10 November 2026",
-     "open_access": true,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-07418825-2026-2747582.json",
-     "abstract_file": "abstracts/10-1080-07418825-2026-2747582.json"
     }
    ]
   },
@@ -636,6 +609,29 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1177/00111287261509564",
+     "url": "https://doi.org/10.1177/00111287261509564",
+     "title": "How the Principles of Effective Intervention Guide State Standards for Intimate Partner Violence Intervention Programs “on Paper” Versus “in Practice”",
+     "journal": "Crime & Delinquency",
+     "issn": "0011-1287",
+     "authors": [
+      "Richards",
+      "Wright",
+      "Ervin",
+      "Whitehouse"
+     ],
+     "author_label": "Richards et al.",
+     "published": "2026-12-01",
+     "created": "2026-12-01",
+     "online_date": "2026-12-01",
+     "date_label": "1 Dec 2026",
+     "meta_date": "1 December 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261509564.json",
+     "abstract_file": "abstracts/10-1177-00111287261509564.json"
+    },
     {
      "doi": "10.1177/00111287261509566",
      "url": "https://doi.org/10.1177/00111287261509566",
@@ -850,29 +846,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261506494.json",
      "abstract_file": "abstracts/10-1177-00111287261506494.json"
-    },
-    {
-     "doi": "10.1177/00111287261506286",
-     "url": "https://doi.org/10.1177/00111287261506286",
-     "title": "Evaluation of the Kentucky Department of Public Advocacy’s Alternative Sentencing Worker Program",
-     "journal": "Crime & Delinquency",
-     "issn": "0011-1287",
-     "authors": [
-      "Ashworth",
-      "Thompson",
-      "White",
-      "Johnson"
-     ],
-     "author_label": "Ashworth et al.",
-     "published": "2026-11-10",
-     "created": "2026-11-10",
-     "online_date": "2026-11-10",
-     "date_label": "10 Nov 2026",
-     "meta_date": "10 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261506286.json",
-     "abstract_file": "abstracts/10-1177-00111287261506286.json"
     }
    ]
   },
@@ -883,6 +856,89 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1093/bjc/azag099",
+     "url": "https://doi.org/10.1093/bjc/azag099",
+     "title": "A struggle for recognition: Understanding the mental health and care experiences of people in prison with severe mental illness",
+     "journal": "British Journal of Criminology",
+     "issn": "0007-0955",
+     "authors": [
+      "Georgiou"
+     ],
+     "author_label": "Georgiou",
+     "published": "2026-12-01",
+     "created": "2026-11-19",
+     "online_date": "2026-12-01",
+     "date_label": "1 Dec 2026",
+     "meta_date": "1 December 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag099.json",
+     "abstract_file": "abstracts/10-1093-bjc-azag099.json"
+    },
+    {
+     "doi": "10.1093/bjc/azag096",
+     "url": "https://doi.org/10.1093/bjc/azag096",
+     "title": "‘It was our patch. We were going to see this through’: An oral history of the Lockerbie disaster and the entanglements of belonging, environment and emotion in rural policing",
+     "journal": "British Journal of Criminology",
+     "issn": "0007-0955",
+     "authors": [
+      "Atkinson",
+      "Clark"
+     ],
+     "author_label": "Atkinson and Clark",
+     "published": "2026-11-30",
+     "created": "2026-11-11",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag096.json",
+     "abstract_file": "abstracts/10-1093-bjc-azag096.json"
+    },
+    {
+     "doi": "10.1093/bjc/azag097",
+     "url": "https://doi.org/10.1093/bjc/azag097",
+     "title": "Engineering the surveillance deputy: The pernicious integration of smart doorbells into a police tech ecosystem",
+     "journal": "British Journal of Criminology",
+     "issn": "0007-0955",
+     "authors": [
+      "Berglund",
+      "Bell",
+      "Laniyonu"
+     ],
+     "author_label": "Berglund et al.",
+     "published": "2026-11-30",
+     "created": "2026-11-11",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026",
+     "meta_date": "30 November 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag097.json",
+     "abstract_file": "abstracts/10-1093-bjc-azag097.json"
+    },
+    {
+     "doi": "10.1093/bjc/azag098",
+     "url": "https://doi.org/10.1093/bjc/azag098",
+     "title": "High heels crime: Towards a conceptual framework for elite female offending",
+     "journal": "British Journal of Criminology",
+     "issn": "0007-0955",
+     "authors": [
+      "Galimi"
+     ],
+     "author_label": "Galimi",
+     "published": "2026-11-30",
+     "created": "2026-11-19",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag098.json",
+     "abstract_file": "abstracts/10-1093-bjc-azag098.json"
+    },
     {
      "doi": "10.1093/bjc/azag091",
      "url": "https://doi.org/10.1093/bjc/azag091",
@@ -946,47 +1002,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag090.json",
      "abstract_file": "abstracts/10-1093-bjc-azag090.json"
-    },
-    {
-     "doi": "10.1093/bjc/azag092",
-     "url": "https://doi.org/10.1093/bjc/azag092",
-     "title": "Rebuilding reparation: a multidimensional theory of repair in restorative justice",
-     "journal": "British Journal of Criminology",
-     "issn": "0007-0955",
-     "authors": [
-      "Suzuki",
-      "Maglione"
-     ],
-     "author_label": "Suzuki and Maglione",
-     "published": "2026-11-14",
-     "created": "2026-10-31",
-     "online_date": "2026-11-14",
-     "date_label": "14 Nov 2026",
-     "meta_date": "14 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag092.json",
-     "abstract_file": "abstracts/10-1093-bjc-azag092.json"
-    },
-    {
-     "doi": "10.1093/bjc/azag089",
-     "url": "https://doi.org/10.1093/bjc/azag089",
-     "title": "Judgecraft from the margins: Decolonizing readings of Rwanda’s gacaca courts",
-     "journal": "British Journal of Criminology",
-     "issn": "0007-0955",
-     "authors": [
-      "Viebach"
-     ],
-     "author_label": "Viebach",
-     "published": "2026-11-13",
-     "created": "2026-10-24",
-     "online_date": "2026-11-13",
-     "date_label": "13 Nov 2026",
-     "meta_date": "13 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1093-bjc-azag089.json",
-     "abstract_file": "abstracts/10-1093-bjc-azag089.json"
     }
    ]
   },
@@ -997,6 +1012,95 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1177/00938548261509305",
+     "url": "https://doi.org/10.1177/00938548261509305",
+     "title": "Measuring Inpatient Aggression Risk with the Violence Risk Scale in a Canadian Forensic Mental Health Sample",
+     "journal": "Criminal Justice and Behavior",
+     "issn": "0093-8548",
+     "authors": [
+      "Cheng",
+      "LoRi",
+      "Nicol",
+      "Haag",
+      "VanHusen"
+     ],
+     "author_label": "Cheng et al.",
+     "published": "2026-12-02",
+     "created": "2026-12-03",
+     "online_date": "2026-12-02",
+     "date_label": "2 Dec 2026",
+     "meta_date": "2 December 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261509305.json",
+     "abstract_file": "abstracts/10-1177-00938548261509305.json"
+    },
+    {
+     "doi": "10.1177/00938548261509306",
+     "url": "https://doi.org/10.1177/00938548261509306",
+     "title": "Who Is Low Risk? Examining how Incorporating Strengths into Scoring Algorithms Impacts Prediction and Classification across Race and Sex in Youth",
+     "journal": "Criminal Justice and Behavior",
+     "issn": "0093-8548",
+     "authors": [
+      "Rieger",
+      "Brown"
+     ],
+     "author_label": "Rieger and Brown",
+     "published": "2026-11-30",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026",
+     "meta_date": "30 November 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261509306.json",
+     "abstract_file": "abstracts/10-1177-00938548261509306.json"
+    },
+    {
+     "doi": "10.1177/00938548261509307",
+     "url": "https://doi.org/10.1177/00938548261509307",
+     "title": "Risk and Protective Factors for High-Harm Youth Offending Among African Australian Young People",
+     "journal": "Criminal Justice and Behavior",
+     "issn": "0093-8548",
+     "authors": [
+      "Kuol",
+      "Ali",
+      "Maharaj",
+      "Shepherd"
+     ],
+     "author_label": "Kuol et al.",
+     "published": "2026-11-30",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261509307.json",
+     "abstract_file": "abstracts/10-1177-00938548261509307.json"
+    },
+    {
+     "doi": "10.1177/00938548261509304",
+     "url": "https://doi.org/10.1177/00938548261509304",
+     "title": "Examining Positive Interactions Between Prison Staff and Incarcerated Women",
+     "journal": "Criminal Justice and Behavior",
+     "issn": "0093-8548",
+     "authors": [
+      "Klemm",
+      "Wright"
+     ],
+     "author_label": "Klemm and Wright",
+     "published": "2026-11-29",
+     "created": "2026-11-30",
+     "online_date": "2026-11-29",
+     "date_label": "29 Nov 2026",
+     "meta_date": "29 November 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261509304.json",
+     "abstract_file": "abstracts/10-1177-00938548261509304.json"
+    },
     {
      "doi": "10.1177/00938548261504050",
      "url": "https://doi.org/10.1177/00938548261504050",
@@ -1084,29 +1188,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261504048.json",
      "abstract_file": "abstracts/10-1177-00938548261504048.json"
-    },
-    {
-     "doi": "10.1177/00938548261497176",
-     "url": "https://doi.org/10.1177/00938548261497176",
-     "title": "The Dual Role of Childhood Callous–Unemotional Traits in the Development of Triarchic Psychopathy: Early Risk Markers and Amplifiers of Stability",
-     "journal": "Criminal Justice and Behavior",
-     "issn": "0093-8548",
-     "authors": [
-      "Gouwy",
-      "Roets",
-      "Talwar",
-      "De Clercq"
-     ],
-     "author_label": "Gouwy et al.",
-     "published": "2026-11-11",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026",
-     "meta_date": "11 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261497176.json",
-     "abstract_file": "abstracts/10-1177-00938548261497176.json"
     }
    ]
   },
@@ -1172,6 +1253,29 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1080/13552600.2026.2771855",
+     "url": "https://doi.org/10.1080/13552600.2026.2771855",
+     "title": "Self-reported paraphilic arousal and behaviour: a comparison of clinical and nonclinical samples",
+     "journal": "Journal of Sexual Aggression",
+     "issn": "1355-2600",
+     "authors": [
+      "Vaskinn",
+      "Olsen",
+      "Holmboe",
+      "Friestad"
+     ],
+     "author_label": "Vaskinn et al.",
+     "published": "2026-12-02",
+     "created": "2026-12-03",
+     "online_date": "2026-12-02",
+     "date_label": "2 Dec 2026",
+     "meta_date": "2 December 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-13552600-2026-2771855.json",
+     "abstract_file": "abstracts/10-1080-13552600-2026-2771855.json"
+    },
     {
      "doi": "10.1080/13552600.2026.2758141",
      "url": "https://doi.org/10.1080/13552600.2026.2758141",
@@ -1280,66 +1384,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-13552600-2026-2764671.json",
      "abstract_file": "abstracts/10-1080-13552600-2026-2764671.json"
-    },
-    {
-     "doi": "10.1080/13552600.2026.2751977",
-     "url": "https://doi.org/10.1080/13552600.2026.2751977",
-     "title": "Findings and lessons learned from the piloting of an on-device app to prevent the viewing of child sexual abuse material",
-     "journal": "Journal of Sexual Aggression",
-     "issn": "1355-2600",
-     "authors": [
-      "Davy",
-      "Allen",
-      "Beier",
-      "Bitzan",
-      "Bogaerts",
-      "De Boeck",
-      "De Caluwé",
-      "Efthymiadou",
-      "Kamitz",
-      "Kleijn",
-      "Lambrechts",
-      "Nentzl",
-      "Oeverland",
-      "Pummell",
-      "Schilg",
-      "Smith",
-      "Terragni",
-      "Van Puyvelde",
-      "Wefers",
-      "Lundrigan"
-     ],
-     "author_label": "Davy et al.",
-     "published": "2026-11-10",
-     "created": "2026-11-10",
-     "online_date": "2026-11-10",
-     "date_label": "10 Nov 2026",
-     "meta_date": "10 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-13552600-2026-2751977.json",
-     "abstract_file": "abstracts/10-1080-13552600-2026-2751977.json"
-    },
-    {
-     "doi": "10.1080/13552600.2026.2754239",
-     "url": "https://doi.org/10.1080/13552600.2026.2754239",
-     "title": "Social reintegration of women survivors of sex trafficking: A scoping review",
-     "journal": "Journal of Sexual Aggression",
-     "issn": "1355-2600",
-     "authors": [
-      "V",
-      "Daniel"
-     ],
-     "author_label": "V and Daniel",
-     "published": "2026-11-10",
-     "created": "2026-11-10",
-     "online_date": "2026-11-10",
-     "date_label": "10 Nov 2026",
-     "meta_date": "10 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-13552600-2026-2754239.json",
-     "abstract_file": "abstracts/10-1080-13552600-2026-2754239.json"
     }
    ]
   },
@@ -1507,154 +1551,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261494968.json",
      "abstract_file": "abstracts/10-1177-15248380261494968.json"
-    },
-    {
-     "doi": "10.1177/15248380261476699",
-     "url": "https://doi.org/10.1177/15248380261476699",
-     "title": "Toward a Definition and Differentiation of Secondary Traumatic Stress, Vicarious Trauma, Post-Traumatic Stress, and Compassion Fatigue in Relation to First Responders: An Integrative Literature Review",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Boudilmi",
-      "Landais",
-      "Guenoun",
-      "Smaniotto",
-      "Urgese",
-      "Essadek"
-     ],
-     "author_label": "Boudilmi et al.",
-     "published": "2026-11-13",
-     "created": "2026-11-13",
-     "online_date": "2026-11-13",
-     "date_label": "13 Nov 2026",
-     "meta_date": "13 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261476699.json",
-     "abstract_file": "abstracts/10-1177-15248380261476699.json"
-    },
-    {
-     "doi": "10.1177/15248380261497419",
-     "url": "https://doi.org/10.1177/15248380261497419",
-     "title": "Systematic Review of Economic Evaluations of Sexual Violence Prevention Interventions in Educational Settings",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Ren",
-      "Fang",
-      "Liu",
-      "Zhu",
-      "Lu",
-      "Jin",
-      "Lin",
-      "Whitaker",
-      "Trang",
-      "Minh",
-      "Anderson",
-      "Yount"
-     ],
-     "author_label": "Ren et al.",
-     "published": "2026-11-11",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026",
-     "meta_date": "11 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497419.json",
-     "abstract_file": "abstracts/10-1177-15248380261497419.json"
-    },
-    {
-     "doi": "10.1177/15248380261497729",
-     "url": "https://doi.org/10.1177/15248380261497729",
-     "title": "Nurses’ Knowledge, Attitudes, and Perceptions of Child Abuse and Neglect in the Gulf Cooperation Council (GCC) Countries: A systematic review",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Asiri",
-      "Garstang",
-      "Wagstaff",
-      "Hallett"
-     ],
-     "author_label": "Asiri et al.",
-     "published": "2026-11-11",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026",
-     "meta_date": "11 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497729.json",
-     "abstract_file": "abstracts/10-1177-15248380261497729.json"
-    },
-    {
-     "doi": "10.1177/15248380261497420",
-     "url": "https://doi.org/10.1177/15248380261497420",
-     "title": "Maternal in the East, Paternal in the West? Event Type, Culture, and the Gendered Patterning of Filicide–Suicide: A Scoping Review",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Lee"
-     ],
-     "author_label": "Lee",
-     "published": "2026-11-09",
-     "created": "2026-11-09",
-     "online_date": "2026-11-09",
-     "date_label": "9 Nov 2026",
-     "meta_date": "9 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497420.json",
-     "abstract_file": "abstracts/10-1177-15248380261497420.json"
-    },
-    {
-     "doi": "10.1177/15248380261497728",
-     "url": "https://doi.org/10.1177/15248380261497728",
-     "title": "A Systematic Review and Network Meta-Analysis of the Effectiveness of Psychological and Psychosocial Interventions for Reducing Posttraumatic Stress, Anxiety, or Depression Among Immigrant and Refugee Children and Youth",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Rafieifar",
-      "Kirsch",
-      "Adeleke",
-      "Haran",
-      "Ponciano",
-      "Held",
-      "Ramirez"
-     ],
-     "author_label": "Rafieifar et al.",
-     "published": "2026-11-09",
-     "created": "2026-11-09",
-     "online_date": "2026-11-09",
-     "date_label": "9 Nov 2026",
-     "meta_date": "9 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497728.json",
-     "abstract_file": "abstracts/10-1177-15248380261497728.json"
-    },
-    {
-     "doi": "10.1177/15248380261497727",
-     "url": "https://doi.org/10.1177/15248380261497727",
-     "title": "Community-Based Child Maltreatment Prevention: A Scoping Review",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Chen",
-      "Liu",
-      "Wang",
-      "Zhang"
-     ],
-     "author_label": "Chen et al.",
-     "published": "2026-11-09",
-     "created": "2026-11-09",
-     "online_date": "2026-11-09",
-     "date_label": "9 Nov 2026",
-     "meta_date": "9 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497727.json",
-     "abstract_file": "abstracts/10-1177-15248380261497727.json"
     }
    ]
   },
@@ -1664,7 +1560,97 @@
    "sort": "published",
    "ok": true,
    "error": null,
-   "items": []
+   "items": [
+    {
+     "doi": "10.1177/18911803261508070",
+     "url": "https://doi.org/10.1177/18911803261508070",
+     "title": "Exploring Methodological Adaptations in Three Rapid Evidence Syntheses: Reflections From Practical Experience",
+     "journal": "Campbell Systematic Reviews",
+     "issn": "1891-1803",
+     "authors": [
+      "Kapoor Malhotra",
+      "Mantri",
+      "Nair"
+     ],
+     "author_label": "Kapoor Malhotra et al.",
+     "published": "2026-12-03",
+     "created": "2026-12-03",
+     "online_date": "2026-12-03",
+     "date_label": "3 Dec 2026",
+     "meta_date": "3 December 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-18911803261508070.json",
+     "abstract_file": "abstracts/10-1177-18911803261508070.json"
+    },
+    {
+     "doi": "10.1177/18911803261510024",
+     "url": "https://doi.org/10.1177/18911803261510024",
+     "title": "A Human-In-The-Loop Framework for Evaluating LLM Generated Long-form Summaries",
+     "journal": "Campbell Systematic Reviews",
+     "issn": "1891-1803",
+     "authors": [
+      "McGowan",
+      "Shin"
+     ],
+     "author_label": "McGowan and Shin",
+     "published": "2026-12-04",
+     "created": "2026-12-04",
+     "online_date": "2026-12-04",
+     "date_label": "4 Dec 2026",
+     "meta_date": "4 December 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-18911803261510024.json",
+     "abstract_file": "abstracts/10-1177-18911803261510024.json"
+    },
+    {
+     "doi": "10.1177/18911803261507679",
+     "url": "https://doi.org/10.1177/18911803261507679",
+     "title": "A Policy-Scale, Global Effect Size Database (ESDB) on Interventions Targeting Children and Youth Violence",
+     "journal": "Campbell Systematic Reviews",
+     "issn": "1891-1803",
+     "authors": [
+      "Umezawa",
+      "Gaffney",
+      "Agyemang Oppong",
+      "Apunyo",
+      "Dela Cruz",
+      "Gupta",
+      "Jung",
+      "Basak",
+      "Abdul-Rahaman",
+      "Basnet",
+      "Villanueva",
+      "Darko",
+      "Ezeh",
+      "Fokou",
+      "Kaledzi",
+      "Kamurari",
+      "Kizza",
+      "Lusiba",
+      "Mohan",
+      "Mohan Das",
+      "Ndagire",
+      "Nkunzimaana",
+      "Orishaba",
+      "Tolin",
+      "Wangi",
+      "White",
+      "Sharma Waddington"
+     ],
+     "author_label": "Umezawa et al.",
+     "published": "2026-12-04",
+     "created": "2026-12-04",
+     "online_date": "2026-12-04",
+     "date_label": "4 Dec 2026",
+     "meta_date": "4 December 2026",
+     "open_access": true,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-18911803261507679.json",
+     "abstract_file": "abstracts/10-1177-18911803261507679.json"
+    }
+   ]
   }
  ],
  "reports": [
@@ -1675,50 +1661,27 @@
    "error": null,
    "items": [
     {
-     "doi": "10.52922/ti78564",
-     "url": "https://doi.org/10.52922/ti78564",
-     "title": "A profile of Australians aligned with the sovereign citizen movement",
+     "doi": "10.52922/sr78540",
+     "url": "https://doi.org/10.52922/sr78540",
+     "title": "The costs of serious and organised crime in Australia, 2024–25",
      "publisher": "Australian Institute of Criminology",
-     "series": "Trends & issues in crime and criminal justice",
+     "series": "Statistical Report",
      "crossref_type": "monograph",
      "authors": [
+      "Voce",
       "Morgan"
      ],
-     "author_label": "Morgan",
-     "published": "2026-11-13",
-     "created": "2026-11-12",
-     "online_date": "2026-11-12",
-     "date_label": "12 Nov 2026",
-     "meta_date": "12 November 2026",
+     "author_label": "Voce and Morgan",
+     "published": "2026-12-02",
+     "created": "2026-12-01",
+     "online_date": "2026-12-01",
+     "date_label": "1 Dec 2026",
+     "meta_date": "1 December 2026",
      "date_basis": "Crossref DOI registration date",
      "open_access": false,
      "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-52922-ti78564.json",
-     "abstract_file": "abstracts/10-52922-ti78564.json"
-    },
-    {
-     "doi": "10.52922/sb78533",
-     "url": "https://doi.org/10.52922/sb78533",
-     "title": "Characteristics of those who subject others to online hate in Australia",
-     "publisher": "Australian Institute of Criminology",
-     "series": "Statistical Bulletin",
-     "crossref_type": "monograph",
-     "authors": [
-      "Doody-Burras",
-      "Doherty",
-      "Bricknell"
-     ],
-     "author_label": "Doody-Burras et al.",
-     "published": "2026-11-12",
-     "created": "2026-11-11",
-     "online_date": "2026-11-11",
-     "date_label": "11 Nov 2026",
-     "meta_date": "11 November 2026",
-     "date_basis": "Crossref DOI registration date",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-52922-sb78533.json",
-     "abstract_file": "abstracts/10-52922-sb78533.json"
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-52922-sr78540.json",
+     "abstract_file": "abstracts/10-52922-sr78540.json"
     }
    ]
   }

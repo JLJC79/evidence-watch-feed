@@ -1,0 +1,25 @@
+{
+ "doi": "10.1007/s11292-026-09803-y",
+ "url": "https://doi.org/10.1007/s11292-026-09803-y",
+ "title": "Feasibility of mobile point-to-point speed enforcement: real-world evidence from urban and rural Queensland",
+ "journal": "Journal of Experimental Criminology",
+ "issn": "1573-3750",
+ "authors": [
+  "Anderson",
+  "Love",
+  "Truelove",
+  "Flanders",
+  "Larue"
+ ],
+ "author_label": "Anderson et al.",
+ "published": "2026-12-03",
+ "created": "2026-12-03",
+ "online_date": "2026-12-03",
+ "date_label": "3 Dec 2026",
+ "meta_date": "3 December 2026",
+ "open_access": true,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1007-s11292-026-09803-y.json",
+ "abstract": "Objectives To examine whether point-to-point speed detection can be operated from mobile platforms, and what factors govern vehicle re-identification between cameras. Methods Three ANPR-equipped vehicles were deployed at 24 Queensland sites across 13 campaigns, yielding 130 directional camera zones spanning major city, regional and remote settings, with separations of 0.8 to 112.6 km. Laser spot speeds were recorded concurrently at 18 sites ( N = 6,941). Results Of 282,779 detections, 32.6% were re-identified downstream, yielding 92,259 matched observations from 46,811 vehicles. Match proportions were 0.49 remote, 0.38 regional and 0.18 major cities. Each road exit reduced the odds of re-identification by 4.0% (OR = 0.96, p = .005), whereas camera separation distance carried no independent effect. Spot readings found 21.9% of observations as speeding compared with 10.5% for average speeds. Conclusions Mobile point-to-point detection met the feasibility criteria set for this study across all settings tested, with matching on exit-free zones comparable to the range reported for fixed systems. Exit opportunity, not camera separation, constrains deployment, and spot and average speed are not interchangeable measures.",
+ "publisher_url": "https://doi.org/10.1007/s11292-026-09803-y"
+}

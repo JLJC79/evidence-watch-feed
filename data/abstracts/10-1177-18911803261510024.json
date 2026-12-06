@@ -1,0 +1,22 @@
+{
+ "doi": "10.1177/18911803261510024",
+ "url": "https://doi.org/10.1177/18911803261510024",
+ "title": "A Human-In-The-Loop Framework for Evaluating LLM Generated Long-form Summaries",
+ "journal": "Campbell Systematic Reviews",
+ "issn": "1891-1803",
+ "authors": [
+  "McGowan",
+  "Shin"
+ ],
+ "author_label": "McGowan and Shin",
+ "published": "2026-12-04",
+ "created": "2026-12-04",
+ "online_date": "2026-12-04",
+ "date_label": "4 Dec 2026",
+ "meta_date": "4 December 2026",
+ "open_access": true,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-18911803261510024.json",
+ "abstract": "Background: Large language models (LLMs) offer opportunities to streamline evidence synthesis, but readable summaries do not necessarily ensure fidelity to source documents. Objectives: We developed and tested a human-in-the-loop framework for evaluating the accuracy, clarity, and completeness of ChatGPT-4o summaries. Methods: We randomly selected 40 articles from the April 2025 Wikipedia-Kaggle Structured Content Snapshot, retaining 29 after rubric calibration and duplicate removal. After removing article leads, we generated approximately 500-word summaries using a standardized prompt. Two trained reviewers independently evaluated each summary against its source article using a five-point scale for each dimension. Results: Most ratings were 4 or 5, yet interrater agreement was substantial for clarity (weighted κ = 0.66), moderate for completeness (κ = 0.42), and fair for accuracy (κ = 0.28). Disagreements about accuracy involved subtle misrepresentations or inferred details. Conclusions: High ratings can coexist with differences in judgments about source fidelity. Evaluating these dimensions separately provides a reproducible framework for assessing LLM-generated summaries in evidence synthesis.",
+ "publisher_url": "https://doi.org/10.1177/18911803261510024"
+}
