@@ -1,11 +1,11 @@
 {
- "generated_at_utc": "2026-12-06T05:58:07Z",
- "generated_at_brisbane": "2026-12-06 15:58 AEST",
+ "generated_at_utc": "2026-12-06T13:09:30Z",
+ "generated_at_brisbane": "2026-12-06 23:09 AEST",
  "window_from": "2026-11-01",
  "window_days": 35,
  "journal_count": 14,
  "journals_failed": 0,
- "article_count": 116,
+ "article_count": 117,
  "report_source_count": 1,
  "report_sources_failed": 0,
  "report_count": 5,
@@ -71,8 +71,28 @@
    "sort": "created",
    "ok": true,
    "error": null,
-   "total_results": 18,
+   "total_results": 19,
    "items": [
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102794",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102794",
+     "title": "Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Lucken",
+      "Baker"
+     ],
+     "author_label": "Lucken and Baker",
+     "published": "2027-01",
+     "created": "2026-12-06",
+     "online_date": "2026-12-06",
+     "date_label": "6 Dec 2026 (in press)",
+     "meta_date": "6 December 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102794.json"
+    },
     {
      "doi": "10.1016/j.jcrimjus.2026.102790",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102790",
@@ -93,6 +113,25 @@
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102790.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102789",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
+     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Simpson"
+     ],
+     "author_label": "Simpson",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102791",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
      "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
@@ -111,25 +150,6 @@
      "open_access": false,
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102789",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
-     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Simpson"
-     ],
-     "author_label": "Simpson",
-     "published": "2027-01",
-     "created": "2026-11-30",
-     "online_date": "2026-11-30",
-     "date_label": "30 Nov 2026 (in press)",
-     "meta_date": "30 November 2026",
-     "open_access": true,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102784",
@@ -197,6 +217,26 @@
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102786.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102787",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
+     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Smith",
+      "Warner"
+     ],
+     "author_label": "Smith and Warner",
+     "published": "2027-01",
+     "created": "2026-11-17",
+     "online_date": "2026-11-17",
+     "date_label": "17 Nov 2026 (in press)",
+     "meta_date": "17 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102788",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102788",
      "title": "Within-neighborhood permeability and crime: The role of accessibility and barriers",
@@ -260,26 +300,6 @@
      "open_access": true,
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102787",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
-     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Smith",
-      "Warner"
-     ],
-     "author_label": "Smith and Warner",
-     "published": "2027-01",
-     "created": "2026-11-17",
-     "online_date": "2026-11-17",
-     "date_label": "17 Nov 2026 (in press)",
-     "meta_date": "17 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102771",
@@ -2281,6 +2301,25 @@
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497729.json"
     },
     {
+     "doi": "10.1177/15248380261497420",
+     "url": "https://doi.org/10.1177/15248380261497420",
+     "title": "Maternal in the East, Paternal in the West? Event Type, Culture, and the Gendered Patterning of Filicide–Suicide: A Scoping Review",
+     "journal": "Trauma, Violence, & Abuse",
+     "issn": "1524-8380",
+     "authors": [
+      "Lee"
+     ],
+     "author_label": "Lee",
+     "published": "2026-11-09",
+     "created": "2026-11-09",
+     "online_date": "2026-11-09",
+     "date_label": "9 Nov 2026",
+     "meta_date": "9 November 2026",
+     "open_access": false,
+     "has_abstract": true,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497420.json"
+    },
+    {
      "doi": "10.1177/15248380261497728",
      "url": "https://doi.org/10.1177/15248380261497728",
      "title": "A Systematic Review and Network Meta-Analysis of the Effectiveness of Psychological and Psychosocial Interventions for Reducing Posttraumatic Stress, Anxiety, or Depression Among Immigrant and Refugee Children and Youth",
@@ -2304,25 +2343,6 @@
      "open_access": true,
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497728.json"
-    },
-    {
-     "doi": "10.1177/15248380261497420",
-     "url": "https://doi.org/10.1177/15248380261497420",
-     "title": "Maternal in the East, Paternal in the West? Event Type, Culture, and the Gendered Patterning of Filicide–Suicide: A Scoping Review",
-     "journal": "Trauma, Violence, & Abuse",
-     "issn": "1524-8380",
-     "authors": [
-      "Lee"
-     ],
-     "author_label": "Lee",
-     "published": "2026-11-09",
-     "created": "2026-11-09",
-     "online_date": "2026-11-09",
-     "date_label": "9 Nov 2026",
-     "meta_date": "9 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261497420.json"
     },
     {
      "doi": "10.1177/15248380261497727",
