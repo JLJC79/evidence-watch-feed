@@ -1,4 +1,4 @@
-# Crossref pull — generated 2026-12-06 23:09 AEST (Brisbane)
+# Crossref pull — generated 2026-12-07 03:37 AEST (Brisbane)
 
 Window: articles dated on or after 2026-11-01 (35 days). Items in the issue's 21-day window are a subset; apply the window at build time using `online_date`. The 21-day subset is also published as window.md and window.json.
 
@@ -10,16 +10,16 @@ Window: articles dated on or after 2026-11-01 (35 days). Items in the issue's 21
 
 ## Journal of Criminal Justice — 18 item(s)
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794
+- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791
 - The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790
 - A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789
-- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772
 - Racial and ethnic inequality in U.S. prison admissions: how admission route and geography change the comparison, 1991–2021 — Cho and Rhee · 18 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102786
-- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787
+- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785
 - Within-neighborhood permeability and crime: The role of accessibility and barriers — Cho et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102788
 - Exploring the relationships between the general theory of crime and social learning in computer hacking — Holt et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102769
-- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785
+- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787
 - When judgment outcomes change: Exploring miscarriages of justice in South Korea — Park et al. · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102771
 - Breaching the ‘Walled Garden’: State-issued carceral communication technology (SCCT) and the incapacitation effect — Dulisse and Connealy · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102783
 - Assessing how redeemability perceptions among law enforcement partners impact program implementation — Davidson et al. · 11 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102782
@@ -105,7 +105,8 @@ Window: articles dated on or after 2026-11-01 (35 days). Items in the issue's 21
 - Comparing the Validity of Commonly Used Risk Assessment Tools in Men With Dual Histories of IPV and Sexual Offending — Davidson et al. · 20 Nov 2026 · open access · https://doi.org/10.1177/10790632261509624
 - Victim–Offender Relationship, Modus Operandi, and Offense Outcomes in Child Molestation: Evidence From China — Xin et al. · 2 Nov 2026 · https://doi.org/10.1177/10790632261503565
 
-## Journal of Sexual Aggression — 11 item(s)
+## Journal of Sexual Aggression — 12 item(s)
+- Handling sexual violence in higher education in Indonesia: a holistic approach based on ecological systems and institutional betrayal theories — Muzayanah et al. · 6 Dec 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2772543
 - Self-reported paraphilic arousal and behaviour: a comparison of clinical and nonclinical samples — Vaskinn et al. · 2 Dec 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2771855
 - A systematic review of the prevalence and types of technology-assisted harmful sexual behaviour in young people — Ashley et al. · 28 Nov 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2758141
 - Punishment or treatment? Public attitudes towards chemical castration — Scurich and Krauss · 26 Nov 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2765755
@@ -129,8 +130,8 @@ Window: articles dated on or after 2026-11-01 (35 days). Items in the issue's 21
 - Toward a Definition and Differentiation of Secondary Traumatic Stress, Vicarious Trauma, Post-Traumatic Stress, and Compassion Fatigue in Relation to First Responders: An Integrative Literature Review — Boudilmi et al. · 13 Nov 2026 · https://doi.org/10.1177/15248380261476699
 - Systematic Review of Economic Evaluations of Sexual Violence Prevention Interventions in Educational Settings — Ren et al. · 11 Nov 2026 · https://doi.org/10.1177/15248380261497419
 - Nurses’ Knowledge, Attitudes, and Perceptions of Child Abuse and Neglect in the Gulf Cooperation Council (GCC) Countries: A systematic review — Asiri et al. · 11 Nov 2026 · open access · https://doi.org/10.1177/15248380261497729
-- Maternal in the East, Paternal in the West? Event Type, Culture, and the Gendered Patterning of Filicide–Suicide: A Scoping Review — Lee · 9 Nov 2026 · https://doi.org/10.1177/15248380261497420
 - A Systematic Review and Network Meta-Analysis of the Effectiveness of Psychological and Psychosocial Interventions for Reducing Posttraumatic Stress, Anxiety, or Depression Among Immigrant and Refugee Children and Youth — Rafieifar et al. · 9 Nov 2026 · open access · https://doi.org/10.1177/15248380261497728
+- Maternal in the East, Paternal in the West? Event Type, Culture, and the Gendered Patterning of Filicide–Suicide: A Scoping Review — Lee · 9 Nov 2026 · https://doi.org/10.1177/15248380261497420
 - Community-Based Child Maltreatment Prevention: A Scoping Review — Chen et al. · 9 Nov 2026 · https://doi.org/10.1177/15248380261497727
 - The Heterogeneity of Executive Function in Individuals With Histories of Childhood Maltreatment: A Three-Level Meta-Analysis — Zhao et al. · 6 Nov 2026 · https://doi.org/10.1177/15248380261497726
 - Police Involvement in Child Maltreatment Cases in the United States: A Systematic Literature Review — Scheuer et al. · 6 Nov 2026 · https://doi.org/10.1177/15248380261497730

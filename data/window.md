@@ -1,6 +1,6 @@
-# Issue window — generated 2026-12-06 23:09 AEST (Brisbane)
+# Issue window — generated 2026-12-07 03:37 AEST (Brisbane)
 
-Items dated on or after 2026-11-15 (21 days). 69 article(s) across 14 journals; 1 report(s). Each line: title — author label · date · flags · DOI · abstract file.
+Items dated on or after 2026-11-15 (21 days). 70 article(s) across 14 journals; 1 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
 ## Criminology — 0 item(s)
 - (none in window)
@@ -10,16 +10,16 @@ Items dated on or after 2026-11-15 (21 days). 69 article(s) across 14 journals; 
 
 ## Journal of Criminal Justice — 13 item(s)
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794 · abstracts/10-1016-j-jcrimjus-2026-102794.json
+- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
 - The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790 · abstracts/10-1016-j-jcrimjus-2026-102790.json
 - A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789 · abstracts/10-1016-j-jcrimjus-2026-102789.json
-- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784 · abstracts/10-1016-j-jcrimjus-2026-102784.json
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772 · abstracts/10-1016-j-jcrimjus-2026-102772.json
 - Racial and ethnic inequality in U.S. prison admissions: how admission route and geography change the comparison, 1991–2021 — Cho and Rhee · 18 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102786 · abstracts/10-1016-j-jcrimjus-2026-102786.json
-- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787 · abstracts/10-1016-j-jcrimjus-2026-102787.json
+- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785 · abstracts/10-1016-j-jcrimjus-2026-102785.json
 - Within-neighborhood permeability and crime: The role of accessibility and barriers — Cho et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102788 · abstracts/10-1016-j-jcrimjus-2026-102788.json
 - Exploring the relationships between the general theory of crime and social learning in computer hacking — Holt et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102769 · abstracts/10-1016-j-jcrimjus-2026-102769.json
-- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785 · abstracts/10-1016-j-jcrimjus-2026-102785.json
+- Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787 · abstracts/10-1016-j-jcrimjus-2026-102787.json
 - When judgment outcomes change: Exploring miscarriages of justice in South Korea — Park et al. · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102771 · abstracts/10-1016-j-jcrimjus-2026-102771.json
 - Breaching the ‘Walled Garden’: State-issued carceral communication technology (SCCT) and the incapacitation effect — Dulisse and Connealy · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102783 · abstracts/10-1016-j-jcrimjus-2026-102783.json
 
@@ -79,7 +79,8 @@ Items dated on or after 2026-11-15 (21 days). 69 article(s) across 14 journals; 
 - From Virus to Sexual Violence: The Dark Spillovers of Pandemic Uncertainty — Wenxin et al. · 26 Nov 2026 · abstract · https://doi.org/10.1177/10790632261503578 · abstracts/10-1177-10790632261503578.json
 - Comparing the Validity of Commonly Used Risk Assessment Tools in Men With Dual Histories of IPV and Sexual Offending — Davidson et al. · 20 Nov 2026 · open access · abstract · https://doi.org/10.1177/10790632261509624 · abstracts/10-1177-10790632261509624.json
 
-## Journal of Sexual Aggression — 6 item(s)
+## Journal of Sexual Aggression — 7 item(s)
+- Handling sexual violence in higher education in Indonesia: a holistic approach based on ecological systems and institutional betrayal theories — Muzayanah et al. · 6 Dec 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2772543 · abstracts/10-1080-13552600-2026-2772543.json
 - Self-reported paraphilic arousal and behaviour: a comparison of clinical and nonclinical samples — Vaskinn et al. · 2 Dec 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2771855 · abstracts/10-1080-13552600-2026-2771855.json
 - A systematic review of the prevalence and types of technology-assisted harmful sexual behaviour in young people — Ashley et al. · 28 Nov 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2758141 · abstracts/10-1080-13552600-2026-2758141.json
 - Punishment or treatment? Public attitudes towards chemical castration — Scurich and Krauss · 26 Nov 2026 · open access · no abstract · https://doi.org/10.1080/13552600.2026.2765755 · abstracts/10-1080-13552600-2026-2765755.json

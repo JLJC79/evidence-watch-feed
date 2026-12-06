@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-06T13:09:30Z",
- "generated_at_brisbane": "2026-12-06 23:09 AEST",
+ "generated_at_utc": "2026-12-06T17:37:38Z",
+ "generated_at_brisbane": "2026-12-07 03:37 AEST",
  "window_from": "2026-11-15",
  "window_days": 21,
  "journal_count": 14,
- "article_count": 69,
+ "article_count": 70,
  "report_count": 1,
  "notes": [
   "Subset of index.json: items whose online_date is on or after 2026-11-15 (21 days before the pull).",
@@ -58,6 +58,27 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102794.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102791",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
+     "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Welner",
+      "DeLisi"
+     ],
+     "author_label": "Welner and DeLisi",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102791.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102790",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102790",
      "title": "The age-graded association between incarceration rates and homicide victimization, 1946–2024",
@@ -96,27 +117,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json",
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102789.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102791",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
-     "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Welner",
-      "DeLisi"
-     ],
-     "author_label": "Welner and DeLisi",
-     "published": "2027-01",
-     "created": "2026-11-30",
-     "online_date": "2026-11-30",
-     "date_label": "30 Nov 2026 (in press)",
-     "meta_date": "30 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102791.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102784",
@@ -187,25 +187,27 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102786.json"
     },
     {
-     "doi": "10.1016/j.jcrimjus.2026.102787",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
-     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
+     "doi": "10.1016/j.jcrimjus.2026.102785",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102785",
+     "title": "Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals",
      "journal": "Journal of Criminal Justice",
      "issn": "0047-2352",
      "authors": [
-      "Smith",
-      "Warner"
+      "Alward",
+      "van Hall",
+      "Caudy",
+      "Baker"
      ],
-     "author_label": "Smith and Warner",
+     "author_label": "Alward et al.",
      "published": "2027-01",
      "created": "2026-11-17",
      "online_date": "2026-11-17",
      "date_label": "17 Nov 2026 (in press)",
      "meta_date": "17 November 2026",
-     "open_access": false,
+     "open_access": true,
      "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102787.json"
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102785.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102788",
@@ -253,27 +255,25 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102769.json"
     },
     {
-     "doi": "10.1016/j.jcrimjus.2026.102785",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102785",
-     "title": "Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals",
+     "doi": "10.1016/j.jcrimjus.2026.102787",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
+     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
      "journal": "Journal of Criminal Justice",
      "issn": "0047-2352",
      "authors": [
-      "Alward",
-      "van Hall",
-      "Caudy",
-      "Baker"
+      "Smith",
+      "Warner"
      ],
-     "author_label": "Alward et al.",
+     "author_label": "Smith and Warner",
      "published": "2027-01",
      "created": "2026-11-17",
      "online_date": "2026-11-17",
      "date_label": "17 Nov 2026 (in press)",
      "meta_date": "17 November 2026",
-     "open_access": true,
+     "open_access": false,
      "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102785.json"
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102787.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102771",
@@ -1274,6 +1274,31 @@
    "ok": true,
    "error": null,
    "items": [
+    {
+     "doi": "10.1080/13552600.2026.2772543",
+     "url": "https://doi.org/10.1080/13552600.2026.2772543",
+     "title": "Handling sexual violence in higher education in Indonesia: a holistic approach based on ecological systems and institutional betrayal theories",
+     "journal": "Journal of Sexual Aggression",
+     "issn": "1355-2600",
+     "authors": [
+      "Muzayanah",
+      "Santoso",
+      "Zakiyah",
+      "Muawanah",
+      "Noviani",
+      "Sofanudin"
+     ],
+     "author_label": "Muzayanah et al.",
+     "published": "2026-12-06",
+     "created": "2026-12-06",
+     "online_date": "2026-12-06",
+     "date_label": "6 Dec 2026",
+     "meta_date": "6 December 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1080-13552600-2026-2772543.json",
+     "abstract_file": "abstracts/10-1080-13552600-2026-2772543.json"
+    },
     {
      "doi": "10.1080/13552600.2026.2771855",
      "url": "https://doi.org/10.1080/13552600.2026.2771855",
