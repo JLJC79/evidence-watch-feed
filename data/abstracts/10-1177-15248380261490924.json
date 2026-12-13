@@ -1,0 +1,22 @@
+{
+ "doi": "10.1177/15248380261490924",
+ "url": "https://doi.org/10.1177/15248380261490924",
+ "title": "The Evolving Global Landscape of Bullying and Related Victimization Research Among Children and Adolescents: A Bibliometric Study and Topic Modeling Analysis",
+ "journal": "Trauma, Violence, & Abuse",
+ "issn": "1524-8380",
+ "authors": [
+  "Ahmad",
+  "Song"
+ ],
+ "author_label": "Ahmad and Song",
+ "published": "2026-12-13",
+ "created": "2026-12-13",
+ "online_date": "2026-12-13",
+ "date_label": "13 Dec 2026",
+ "meta_date": "13 December 2026",
+ "open_access": false,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-15248380261490924.json",
+ "abstract": "Bullying and other related forms of victimization among children and adolescents are major global public health concerns with long-lasting mental, social, and developmental consequences. However, the long-term evolution of research, thematic structure, and geographic distribution remains incompletely understood. The current study aimed to map the geographic distribution, evolution, and thematic structure of research on bullying and related forms of victimization and their associated health outcomes. We conducted a bibliometric study and topic modeling analysis of 1,940 publications indexed in MEDLINE, Scopus, and the Web of Science Core Collection databases from 1974 to 2024. Bibliometric indicators, thematic evolution, and conceptual structure were analyzed using R-based tools. The network visualization approach was used to examine collaboration patterns and keyword relationships. Research has evolved significantly over the past five decades. Early research (1980s–1990s) emphasized institutional and family-based child maltreatment, followed by school-based peer victimization in the 2000s, and more recently, cyberbullying and digital environments. Mental health outcomes, including depression, suicidal ideation, and substance use, now dominate the field, while long-term consequences of childhood abuse remain consistently studied. Thematic analysis revealed distinct research trajectories across related victimization domains, with a notable disconnect between home- and school-based victimization research. These patterns show differences in terminology and research emphasis across fields. Therefore, the findings should not be interpreted as definitive evidence of isolated research silos. Research output is highly concentrated in high-income regions, particularly North America and Europe, which together account for approximately 90% of publications. This regional imbalance shows unequal representation in knowledge and research output, potentially limiting the global generalizability of existing scientific evidence. Bullying research is increasingly specialized and digitally focused, with growing emphasis on mental health. Persistent global inequities and differences in research focus across domains may limit the integration of evidence needed to inform comprehensive prevention approaches. Greater interdisciplinary integration and broader geographic representation are needed to address the full spectrum of victimization and its health impacts.",
+ "publisher_url": "https://doi.org/10.1177/15248380261490924"
+}

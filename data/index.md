@@ -1,4 +1,4 @@
-# Crossref pull — generated 2026-12-13 21:52 AEST (Brisbane)
+# Crossref pull — generated 2026-12-14 04:57 AEST (Brisbane)
 
 Window: articles dated on or after 2026-11-08 (35 days). Items in the issue's 21-day window are a subset; apply the window at build time using `online_date`. The 21-day subset is also published as window.md and window.json.
 
@@ -10,16 +10,16 @@ Window: articles dated on or after 2026-11-08 (35 days). Items in the issue's 21
 - Restrictive housing and prison misconduct: Insights and findings from a meta-analysis — Labrecque et al. · 9 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102795
 - Controlling shootings by focusing on tail risks — MacDonald et al. · 9 Dec 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102792
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794
-- The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790
 - Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791
 - A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789
+- The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772
 - Racial and ethnic inequality in U.S. prison admissions: how admission route and geography change the comparison, 1991–2021 — Cho and Rhee · 18 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102786
 - Exploring the relationships between the general theory of crime and social learning in computer hacking — Holt et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102769
 - Within-neighborhood permeability and crime: The role of accessibility and barriers — Cho et al. · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102788
-- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785
 - Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data — Smith and Warner · 17 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102787
+- Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals — Alward et al. · 17 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102785
 - When judgment outcomes change: Exploring miscarriages of justice in South Korea — Park et al. · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102771
 - Breaching the ‘Walled Garden’: State-issued carceral communication technology (SCCT) and the incapacitation effect — Dulisse and Connealy · 15 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102783
 - Assessing how redeemability perceptions among law enforcement partners impact program implementation — Davidson et al. · 11 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102782
@@ -118,7 +118,10 @@ Window: articles dated on or after 2026-11-08 (35 days). Items in the issue's 21
 - Findings and lessons learned from the piloting of an on-device app to prevent the viewing of child sexual abuse material — Davy et al. · 10 Nov 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2751977
 - Social reintegration of women survivors of sex trafficking: A scoping review — V and Daniel · 10 Nov 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2754239
 
-## Trauma, Violence, & Abuse — 18 item(s)
+## Trauma, Violence, & Abuse — 21 item(s)
+- The Evolving Global Landscape of Bullying and Related Victimization Research Among Children and Adolescents: A Bibliometric Study and Topic Modeling Analysis — Ahmad and Song · 13 Dec 2026 · https://doi.org/10.1177/15248380261490924
+- A Systematic Review of the Studies of Forced Marriage for Women and Girls During the COVID-19 Pandemic — Tong et al. · 13 Dec 2026 · open access · https://doi.org/10.1177/15248380261500017
+- Critically Examining the Complex Intersections Between Intimate Partner Violence and Substance Use: A Scoping Review of Reviews — Wathen et al. · 13 Dec 2026 · open access · https://doi.org/10.1177/15248380261497415
 - A Rapid Review of Online Interventions for Domestic and Family Violence Male Perpetrators — Forest and McDermott · 9 Dec 2026 · open access · https://doi.org/10.1177/15248380261508445
 - Media Coverage of Intimate Partner Femicide: A Scoping Review of News Sourcing and Narrative Patterns — Boyd et al. · 9 Dec 2026 · open access · https://doi.org/10.1177/15248380261505490
 - What About Me? Children’s Experiences of Children’s Advocacy Centers and Barnahus: A Systematic Scoping Review — Haahr-Pedersen et al. · 9 Dec 2026 · https://doi.org/10.1177/15248380261504984

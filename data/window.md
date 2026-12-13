@@ -1,6 +1,6 @@
-# Issue window — generated 2026-12-13 21:52 AEST (Brisbane)
+# Issue window — generated 2026-12-14 04:57 AEST (Brisbane)
 
-Items dated on or after 2026-11-22 (21 days). 63 article(s) across 14 journals; 3 report(s). Each line: title — author label · date · flags · DOI · abstract file.
+Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 3 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
 ## Criminology — 0 item(s)
 - (none in window)
@@ -12,9 +12,9 @@ Items dated on or after 2026-11-22 (21 days). 63 article(s) across 14 journals; 
 - Restrictive housing and prison misconduct: Insights and findings from a meta-analysis — Labrecque et al. · 9 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102795 · abstracts/10-1016-j-jcrimjus-2026-102795.json
 - Controlling shootings by focusing on tail risks — MacDonald et al. · 9 Dec 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102792 · abstracts/10-1016-j-jcrimjus-2026-102792.json
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794 · abstracts/10-1016-j-jcrimjus-2026-102794.json
-- The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790 · abstracts/10-1016-j-jcrimjus-2026-102790.json
 - Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
 - A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789 · abstracts/10-1016-j-jcrimjus-2026-102789.json
+- The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790 · abstracts/10-1016-j-jcrimjus-2026-102790.json
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784 · abstracts/10-1016-j-jcrimjus-2026-102784.json
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772 · abstracts/10-1016-j-jcrimjus-2026-102772.json
 
@@ -81,7 +81,10 @@ Items dated on or after 2026-11-22 (21 days). 63 article(s) across 14 journals; 
 - Violent pornography consumption and dominant sexual behaviours: Examining the role of rape myth acceptance — Leon et al. · 26 Nov 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2768387 · abstracts/10-1080-13552600-2026-2768387.json
 - Adolescent females who sexually offend against female child victims: a forensic psychiatric study from Turkey — Kavruk Erdim and Ağrıtmış · 25 Nov 2026 · no abstract · https://doi.org/10.1080/13552600.2026.2765346 · abstracts/10-1080-13552600-2026-2765346.json
 
-## Trauma, Violence, & Abuse — 7 item(s)
+## Trauma, Violence, & Abuse — 10 item(s)
+- The Evolving Global Landscape of Bullying and Related Victimization Research Among Children and Adolescents: A Bibliometric Study and Topic Modeling Analysis — Ahmad and Song · 13 Dec 2026 · abstract · https://doi.org/10.1177/15248380261490924 · abstracts/10-1177-15248380261490924.json
+- A Systematic Review of the Studies of Forced Marriage for Women and Girls During the COVID-19 Pandemic — Tong et al. · 13 Dec 2026 · open access · abstract · https://doi.org/10.1177/15248380261500017 · abstracts/10-1177-15248380261500017.json
+- Critically Examining the Complex Intersections Between Intimate Partner Violence and Substance Use: A Scoping Review of Reviews — Wathen et al. · 13 Dec 2026 · open access · abstract · https://doi.org/10.1177/15248380261497415 · abstracts/10-1177-15248380261497415.json
 - A Rapid Review of Online Interventions for Domestic and Family Violence Male Perpetrators — Forest and McDermott · 9 Dec 2026 · open access · abstract · https://doi.org/10.1177/15248380261508445 · abstracts/10-1177-15248380261508445.json
 - Media Coverage of Intimate Partner Femicide: A Scoping Review of News Sourcing and Narrative Patterns — Boyd et al. · 9 Dec 2026 · open access · abstract · https://doi.org/10.1177/15248380261505490 · abstracts/10-1177-15248380261505490.json
 - What About Me? Children’s Experiences of Children’s Advocacy Centers and Barnahus: A Systematic Scoping Review — Haahr-Pedersen et al. · 9 Dec 2026 · abstract · https://doi.org/10.1177/15248380261504984 · abstracts/10-1177-15248380261504984.json
