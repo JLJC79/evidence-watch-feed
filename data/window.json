@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-13T18:57:30Z",
- "generated_at_brisbane": "2026-12-14 04:57 AEST",
- "window_from": "2026-11-22",
+ "generated_at_utc": "2026-12-14T00:27:33Z",
+ "generated_at_brisbane": "2026-12-14 10:27 AEST",
+ "window_from": "2026-11-23",
  "window_days": 21,
  "journal_count": 14,
- "article_count": 66,
+ "article_count": 64,
  "report_count": 3,
  "notes": [
-  "Subset of index.json: items whose online_date is on or after 2026-11-22 (21 days before the pull).",
+  "Subset of index.json: items whose online_date is on or after 2026-11-23 (21 days before the pull).",
   "Order of 'journals' is the fixed order the issue must use; a journal with no items in the window still appears.",
   "abstract_file is the path under data/ of the item's abstract file (abstract_url is the same file as a full URL).",
   "Items dropped as corrections, editorials, protocols or out-of-scope Campbell reviews are not listed here; see index.md."
@@ -110,6 +110,26 @@
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102794.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102789",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
+     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Simpson"
+     ],
+     "author_label": "Simpson",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json",
+     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102789.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102791",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
      "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
@@ -129,26 +149,6 @@
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json",
      "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102791.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102789",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
-     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Simpson"
-     ],
-     "author_label": "Simpson",
-     "published": "2027-01",
-     "created": "2026-11-30",
-     "online_date": "2026-11-30",
-     "date_label": "30 Nov 2026 (in press)",
-     "meta_date": "30 November 2026",
-     "open_access": true,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json",
-     "abstract_file": "abstracts/10-1016-j-jcrimjus-2026-102789.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102790",
@@ -669,28 +669,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261509565.json",
      "abstract_file": "abstracts/10-1177-00111287261509565.json"
-    },
-    {
-     "doi": "10.1177/00111287261506261",
-     "url": "https://doi.org/10.1177/00111287261506261",
-     "title": "Race and Avoiding the Police: The Importance of Fear and Contact Type",
-     "journal": "Crime & Delinquency",
-     "issn": "0011-1287",
-     "authors": [
-      "Graham",
-      "Pickett",
-      "Cullen"
-     ],
-     "author_label": "Graham et al.",
-     "published": "2026-11-22",
-     "created": "2026-11-23",
-     "online_date": "2026-11-22",
-     "date_label": "22 Nov 2026",
-     "meta_date": "22 November 2026",
-     "open_access": false,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261506261.json",
-     "abstract_file": "abstracts/10-1177-00111287261506261.json"
     }
    ]
   },
@@ -1010,28 +988,6 @@
      "has_abstract": true,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261504050.json",
      "abstract_file": "abstracts/10-1177-00938548261504050.json"
-    },
-    {
-     "doi": "10.1177/00938548261504045",
-     "url": "https://doi.org/10.1177/00938548261504045",
-     "title": "Justice in Progress: Exploring Approaches, Barriers and Delays to Managing Stalking",
-     "journal": "Criminal Justice and Behavior",
-     "issn": "0093-8548",
-     "authors": [
-      "Weekes",
-      "Storey",
-      "Pina"
-     ],
-     "author_label": "Weekes et al.",
-     "published": "2026-11-22",
-     "created": "2026-11-23",
-     "online_date": "2026-11-22",
-     "date_label": "22 Nov 2026",
-     "meta_date": "22 November 2026",
-     "open_access": true,
-     "has_abstract": true,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00938548261504045.json",
-     "abstract_file": "abstracts/10-1177-00938548261504045.json"
     }
    ]
   },

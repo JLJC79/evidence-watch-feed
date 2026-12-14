@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-13T18:57:30Z",
- "generated_at_brisbane": "2026-12-14 04:57 AEST",
- "window_from": "2026-11-08",
+ "generated_at_utc": "2026-12-14T00:27:33Z",
+ "generated_at_brisbane": "2026-12-14 10:27 AEST",
+ "window_from": "2026-11-09",
  "window_days": 35,
  "journal_count": 14,
  "journals_failed": 0,
@@ -118,6 +118,25 @@
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102794.json"
     },
     {
+     "doi": "10.1016/j.jcrimjus.2026.102789",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
+     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Simpson"
+     ],
+     "author_label": "Simpson",
+     "published": "2027-01",
+     "created": "2026-11-30",
+     "online_date": "2026-11-30",
+     "date_label": "30 Nov 2026 (in press)",
+     "meta_date": "30 November 2026",
+     "open_access": true,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json"
+    },
+    {
      "doi": "10.1016/j.jcrimjus.2026.102791",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102791",
      "title": "Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing",
@@ -136,25 +155,6 @@
      "open_access": true,
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102791.json"
-    },
-    {
-     "doi": "10.1016/j.jcrimjus.2026.102789",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102789",
-     "title": "A field study of police vehicle presence at stop signs: Do motorists stop with no cop?",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Simpson"
-     ],
-     "author_label": "Simpson",
-     "published": "2027-01",
-     "created": "2026-11-30",
-     "online_date": "2026-11-30",
-     "date_label": "30 Nov 2026 (in press)",
-     "meta_date": "30 November 2026",
-     "open_access": true,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102789.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102790",
@@ -284,26 +284,6 @@
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102788.json"
     },
     {
-     "doi": "10.1016/j.jcrimjus.2026.102787",
-     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
-     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
-     "journal": "Journal of Criminal Justice",
-     "issn": "0047-2352",
-     "authors": [
-      "Smith",
-      "Warner"
-     ],
-     "author_label": "Smith and Warner",
-     "published": "2027-01",
-     "created": "2026-11-17",
-     "online_date": "2026-11-17",
-     "date_label": "17 Nov 2026 (in press)",
-     "meta_date": "17 November 2026",
-     "open_access": false,
-     "has_abstract": false,
-     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json"
-    },
-    {
      "doi": "10.1016/j.jcrimjus.2026.102785",
      "url": "https://doi.org/10.1016/j.jcrimjus.2026.102785",
      "title": "Cynical views as barriers for change: Legal attitudes and willingness to change among formerly incarcerated individuals",
@@ -324,6 +304,26 @@
      "open_access": true,
      "has_abstract": false,
      "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102785.json"
+    },
+    {
+     "doi": "10.1016/j.jcrimjus.2026.102787",
+     "url": "https://doi.org/10.1016/j.jcrimjus.2026.102787",
+     "title": "Criminalizing victims? Classification of commercial sexual exploitation of minors in NIBRS data",
+     "journal": "Journal of Criminal Justice",
+     "issn": "0047-2352",
+     "authors": [
+      "Smith",
+      "Warner"
+     ],
+     "author_label": "Smith and Warner",
+     "published": "2027-01",
+     "created": "2026-11-17",
+     "online_date": "2026-11-17",
+     "date_label": "17 Nov 2026 (in press)",
+     "meta_date": "17 November 2026",
+     "open_access": false,
+     "has_abstract": false,
+     "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1016-j-jcrimjus-2026-102787.json"
     },
     {
      "doi": "10.1016/j.jcrimjus.2026.102771",

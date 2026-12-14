@@ -1,6 +1,6 @@
-# Issue window — generated 2026-12-14 04:57 AEST (Brisbane)
+# Issue window — generated 2026-12-14 10:27 AEST (Brisbane)
 
-Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 3 report(s). Each line: title — author label · date · flags · DOI · abstract file.
+Items dated on or after 2026-11-23 (21 days). 64 article(s) across 14 journals; 3 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
 ## Criminology — 0 item(s)
 - (none in window)
@@ -12,8 +12,8 @@ Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 
 - Restrictive housing and prison misconduct: Insights and findings from a meta-analysis — Labrecque et al. · 9 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102795 · abstracts/10-1016-j-jcrimjus-2026-102795.json
 - Controlling shootings by focusing on tail risks — MacDonald et al. · 9 Dec 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102792 · abstracts/10-1016-j-jcrimjus-2026-102792.json
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794 · abstracts/10-1016-j-jcrimjus-2026-102794.json
-- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
 - A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789 · abstracts/10-1016-j-jcrimjus-2026-102789.json
+- Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
 - The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790 · abstracts/10-1016-j-jcrimjus-2026-102790.json
 - Re-examining the links between household poverty and childhood offending: A mediation analysis specifying direct and indirect effects — Kurpiel et al. · 27 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102784 · abstracts/10-1016-j-jcrimjus-2026-102784.json
 - Is birth weight associated with an increased risk of victimization in adolescence and adulthood? Results from a longitudinal sample of males and females — Malikova et al. · 26 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102772 · abstracts/10-1016-j-jcrimjus-2026-102772.json
@@ -34,7 +34,7 @@ Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 
 ## Justice Quarterly — 1 item(s)
 - Legitimacy or Fear-Induced Compliance? An Emotions-Imbued Examination of the Process-Based Model of Policing — Solomon and Barnum · 24 Nov 2026 · no abstract · https://doi.org/10.1080/07418825.2026.2757494 · abstracts/10-1080-07418825-2026-2757494.json
 
-## Crime & Delinquency — 12 item(s)
+## Crime & Delinquency — 11 item(s)
 - The Relationship Between Mental Health Indicators and Programming in Prisons: A Gender Moderated Latent Class Analysis — Mata et al. · 11 Dec 2026 · abstract · https://doi.org/10.1177/00111287261512229 · abstracts/10-1177-00111287261512229.json
 - Intelligence and Socioeconomic Conditions as Independent Predictors of Property and Violent Crime Rates — McCann · 11 Dec 2026 · open access · abstract · https://doi.org/10.1177/00111287261514396 · abstracts/10-1177-00111287261514396.json
 - Pretrial Factors and Equitable Bias Analysis — Terranova · 11 Dec 2026 · abstract · https://doi.org/10.1177/00111287261506280 · abstracts/10-1177-00111287261506280.json
@@ -46,7 +46,6 @@ Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 
 - Unpacking the Associations Between Experiencing Violence, Witnessing Violence, and Delinquent Reoffending: Evidence From a Sample of Adjudicated Youth — Hayes and Connolly · 26 Nov 2026 · abstract · https://doi.org/10.1177/00111287261509557 · abstracts/10-1177-00111287261509557.json
 - Racial Disparities in Charge Reductions at Case Screening — Yue and Dunlea · 25 Nov 2026 · abstract · https://doi.org/10.1177/00111287261509558 · abstracts/10-1177-00111287261509558.json
 - Does Disciplinary Segregation Reduce Misconduct? Evidence From Minnesota Prisons — McNeeley and Palmieri · 25 Nov 2026 · abstract · https://doi.org/10.1177/00111287261509565 · abstracts/10-1177-00111287261509565.json
-- Race and Avoiding the Police: The Importance of Fear and Contact Type — Graham et al. · 22 Nov 2026 · abstract · https://doi.org/10.1177/00111287261506261 · abstracts/10-1177-00111287261506261.json
 
 ## British Journal of Criminology — 8 item(s)
 - Race, identity and identification in the era of Big DNA — Skinner · 12 Dec 2026 · abstract · https://doi.org/10.1093/bjc/azag102 · abstracts/10-1093-bjc-azag102.json
@@ -58,14 +57,13 @@ Items dated on or after 2026-11-22 (21 days). 66 article(s) across 14 journals; 
 - Engineering the surveillance deputy: The pernicious integration of smart doorbells into a police tech ecosystem — Berglund et al. · 30 Nov 2026 · abstract · https://doi.org/10.1093/bjc/azag097 · abstracts/10-1093-bjc-azag097.json
 - High heels crime: Towards a conceptual framework for elite female offending — Galimi · 30 Nov 2026 · open access · abstract · https://doi.org/10.1093/bjc/azag098 · abstracts/10-1093-bjc-azag098.json
 
-## Criminal Justice and Behavior — 7 item(s)
+## Criminal Justice and Behavior — 6 item(s)
 - The Implementation of Marijuana Legislation and The Cycle of Reentry and Reincarceration — Silver and DeMichele · 6 Dec 2026 · abstract · https://doi.org/10.1177/00938548261509309 · abstracts/10-1177-00938548261509309.json
 - Measuring Inpatient Aggression Risk with the Violence Risk Scale in a Canadian Forensic Mental Health Sample — Cheng et al. · 2 Dec 2026 · abstract · https://doi.org/10.1177/00938548261509305 · abstracts/10-1177-00938548261509305.json
 - Who Is Low Risk? Examining how Incorporating Strengths into Scoring Algorithms Impacts Prediction and Classification across Race and Sex in Youth — Rieger and Brown · 30 Nov 2026 · abstract · https://doi.org/10.1177/00938548261509306 · abstracts/10-1177-00938548261509306.json
 - Risk and Protective Factors for High-Harm Youth Offending Among African Australian Young People — Kuol et al. · 30 Nov 2026 · open access · abstract · https://doi.org/10.1177/00938548261509307 · abstracts/10-1177-00938548261509307.json
 - Examining Positive Interactions Between Prison Staff and Incarcerated Women — Klemm and Wright · 29 Nov 2026 · abstract · https://doi.org/10.1177/00938548261509304 · abstracts/10-1177-00938548261509304.json
 - Intimate Partner Violence Risk Assessment in Dating Violence: Validity of the ODARA in Cases without Prior Cohabitation — Hilton et al. · 23 Nov 2026 · abstract · https://doi.org/10.1177/00938548261504050 · abstracts/10-1177-00938548261504050.json
-- Justice in Progress: Exploring Approaches, Barriers and Delays to Managing Stalking — Weekes et al. · 22 Nov 2026 · open access · abstract · https://doi.org/10.1177/00938548261504045 · abstracts/10-1177-00938548261504045.json
 
 ## Sexual Abuse — 2 item(s)
 - The Role of Victim Age, Risk Level, and Race on Punishment Attitudes Toward Individuals Who Sexually Offend — Calobrisi and Knight · 12 Dec 2026 · open access · abstract · https://doi.org/10.1177/10790632261475326 · abstracts/10-1177-10790632261475326.json
