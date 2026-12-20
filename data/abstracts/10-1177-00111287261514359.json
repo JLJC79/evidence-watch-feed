@@ -1,0 +1,21 @@
+{
+ "doi": "10.1177/00111287261514359",
+ "url": "https://doi.org/10.1177/00111287261514359",
+ "title": "Criminal History Across Extremist Mobilization Outcomes",
+ "journal": "Crime & Delinquency",
+ "issn": "0011-1287",
+ "authors": [
+  "Wilson"
+ ],
+ "author_label": "Wilson",
+ "published": "2026-12-13",
+ "created": "2026-12-14",
+ "online_date": "2026-12-13",
+ "date_label": "13 Dec 2026",
+ "meta_date": "13 December 2026",
+ "open_access": false,
+ "has_abstract": true,
+ "abstract_url": "https://jljc79.github.io/evidence-watch-feed/data/abstracts/10-1177-00111287261514359.json",
+ "abstract": "Using cross-sectional data from the Profiles of Individual Radicalization in the United States (PIRUS), this study examines associations between nonviolent and violent pre-radicalization criminal histories and plot advancement, recorded preparation, and anticipated fatalities. Ordinal and threshold models use common covariates, network-clustered standard errors, multiple imputation, and sensitivity analyses. Both histories are positively associated with plot status and advancement among plot-involved cases, as well as binary violence in a supplementary model. Violent history is negatively associated with preparation in primary models, although this estimate weakens in sensitivity analyses. Neither history has a significant overall ordinal association with anticipated fatalities, but negative associations appear at higher thresholds. Positive violence and plot associations therefore do not extend uniformly to preparation and anticipated lethality.",
+ "publisher_url": "https://doi.org/10.1177/00111287261514359"
+}
