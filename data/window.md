@@ -1,4 +1,4 @@
-# Issue window — generated 2026-12-20 19:59 AEST (Brisbane)
+# Issue window — generated 2026-12-21 01:00 AEST (Brisbane)
 
 Items dated on or after 2026-11-29 (21 days). 69 article(s) across 14 journals; 7 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
@@ -19,9 +19,9 @@ Items dated on or after 2026-11-29 (21 days). 69 article(s) across 14 journals; 
 - Restrictive housing and prison misconduct: Insights and findings from a meta-analysis — Labrecque et al. · 9 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102795 · abstracts/10-1016-j-jcrimjus-2026-102795.json
 - Controlling shootings by focusing on tail risks — MacDonald et al. · 9 Dec 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102792 · abstracts/10-1016-j-jcrimjus-2026-102792.json
 - Thinking about employment: a quantitative analysis of futurelessness and resilience among men with a criminal record — Lucken and Baker · 6 Dec 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102794 · abstracts/10-1016-j-jcrimjus-2026-102794.json
+- A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789 · abstracts/10-1016-j-jcrimjus-2026-102789.json
 - The age-graded association between incarceration rates and homicide victimization, 1946–2024 — Tuttle · 30 Nov 2026 (in press) · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102790 · abstracts/10-1016-j-jcrimjus-2026-102790.json
 - Roper, Graham, & Miller revisited: stable forensic constructs and evidence-based sentencing — Welner and DeLisi · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102791 · abstracts/10-1016-j-jcrimjus-2026-102791.json
-- A field study of police vehicle presence at stop signs: Do motorists stop with no cop? — Simpson · 30 Nov 2026 (in press) · open access · no abstract · https://doi.org/10.1016/j.jcrimjus.2026.102789 · abstracts/10-1016-j-jcrimjus-2026-102789.json
 
 ## Journal of Experimental Criminology — 4 item(s)
 - Could this meeting be virtual? Findings from an experiment testing the effectiveness of virtual supervision in adult probation — Viglione and Caudy · 7 Dec 2026 · open access · no abstract · https://doi.org/10.1007/s11292-026-09804-x · abstracts/10-1007-s11292-026-09804-x.json
