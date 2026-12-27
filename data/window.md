@@ -1,4 +1,4 @@
-# Issue window — generated 2026-12-27 21:02 AEST (Brisbane)
+# Issue window — generated 2026-12-28 01:49 AEST (Brisbane)
 
 Items dated on or after 2026-12-06 (21 days). 66 article(s) across 14 journals; 6 report(s). Each line: title — author label · date · flags · DOI · abstract file.
 
