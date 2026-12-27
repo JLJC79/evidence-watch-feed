@@ -1,4 +1,4 @@
-# Crossref pull — generated 2026-12-27 14:31 AEST (Brisbane)
+# Crossref pull — generated 2026-12-27 21:02 AEST (Brisbane)
 
 Window: articles dated on or after 2026-11-22 (35 days). Items in the issue's 21-day window are a subset; apply the window at build time using `online_date`. The 21-day subset is also published as window.md and window.json.
 
